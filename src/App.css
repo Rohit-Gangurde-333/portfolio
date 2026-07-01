@@ -1,0 +1,15 @@
+section {
+    padding: 100px 10%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 40px;
+    color: #38bdf8;
+    margin-bottom: 50px;
+}

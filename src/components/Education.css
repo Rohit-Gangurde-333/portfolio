@@ -1,0 +1,35 @@
+.education-card {
+    background: #0f172a;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 800px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, .3);
+}
+
+.education-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.education-card h4 {
+    margin-bottom: 10px;
+}
+
+.education-card span {
+    color: #94a3b8;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
